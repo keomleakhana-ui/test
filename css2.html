@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+    }
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    /* style the header */
+    div#header{
+      background-color: #666;
+      padding: 30px;
+      text-align: center;
+      font-size: 35px;
+      color: white;  
+    }
+    /*  container for flexboxes */
+    div#section {
+        display: -webkit-inline-flex;
+        display: flex;
+        width: 80%;
+        margin: 0 auto;
+    }
+    /* style the navigation menu */
+    nav {
+        flex: 1;
+        background: #ccc;
+        padding: 20px;
+    }
+    /* style the list inside the menu */
+    nav u1{
+        list-style-type: none;
+        padding: 0;
+    }
+    /* style the content */
+    div#artical{
+        flex: 3;
+        background-color: #fif1f1;
+        padding: 10px;
+    }
+    /* style the footer */
+    div#footer{
+        background-color: black;
+        padding: 10px;
+        text-align: center;
+        color: white;
+    }
+</style>
+<body>
+    <div id="header">
+        <h1>Hello everyone</h1>
+    </div>
+    <div id="section">
+        <nav>
+            <ul>
+                <li>First Page</li> 
+                <li>About ETEC</li>
+                <li>Communication</li>
+            </ul>
+        </nav>
+        <div id="artical">
+            <h1>ETEC Center</h1>
+            <p>Cambodai is the best country and have a lot of conditional</p>
+        </div>
+    </div>
+    <div id="footer">
+        <p> Website</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    body{
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .parent{
+        width: 300px;
+    }
+    .btn{
+        width: 100%;
+    }
+    .parent:hover .container{
+        height: 100px;
+    }
+    .container{
+        width: 100%;
+        height: 0;
+        background-color: yellow;
+        overflow: hidden;
+        transition: all 0.8s ease-in-out;
+    }
+    .icon2{
+        display: none;
+    }
+    .parent:hover .icon1{
+        display: block;
+    }
+    .control{
+        width: 100%;
+        height: 100px;
+        margin-top: 10px;
+    }
+    a{
+        text-decoration: none;
+        margin-top: 10px;
+    }
+    a:hover{
+        color: yellow;
+        text-decoration: underline;
+    }
+</style>
+<body>
+    <div class="parent">
+        <button class="btn">Select Option
+            <svg class="icon1"></svg>
+            <svg class="icon2"></svg>
+        </button>
+        <div class="container">
+            <a href="">Youtube</a><br>
+            <a href="">Fackbook</a><br>
+            <a href="">Instagram</a><br>
+            <a href="">Tik Tok</a><br>
+        </div>
+    </div>
+</body>
+</html>

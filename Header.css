@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.section{
+    width: 100%;
+}
+header{
+    padding: 0px 30px;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.option-menu{
+    width: 20%;
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    justify-content: space-around;
+}
+.option-menu a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.logo{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.logo img{
+    width: 90px;
+    height: 50%;
+}
+.register{
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.search{
+    width: 200px;
+    height: 40%;
+    display: flex;
+    border: 2px solid gray;
+    border-radius: 3px;
+}
+.search input{
+    outline: none;
+    border-style: none;
+    background: transparent;
+}
+.notification{
+    width: 30px;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.count{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    background-color: red;
+    position: absolute;
+    color: white;
+    top: 0px;
+    right: 0px;
+}
+.register svg{
+    width: 30px;
+}
+.btn-login{
+    font-size: 25px;
+    border-style: none;
+    background-color: transparent;
+    font-weight: bold;
+}
+.btn-register{
+    font-size: 25px;
+    border-style: none;
+    background-color: transparent;
+    font-weight: bold;
+}
+.img-card img{
+    width: 100%;
+    height: 800px;
+}
+.pic {
+    display: flex;
+}
+.zando-app{
+    width: 100%;
+    padding: 20px 40px;
+}
+.jecket{
+    display: grid;
+    gap: 20px;
+
+    grid-template-columns: repeat(4,320px);
+    grid-template-rows:400px;
+}
+.jecket > div{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; ;
+}
+.shirt h1{
+    padding-left: 50px;
+    margin-bottom: 10px;
+}
+.card-boy{
+    width: 320px;
+    height: 400px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.card-img{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+    margin-bottom: 10px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+.card-img img{
+    width: 70%;
+    height: 100%;
+}
+.card-title{
+    width: 100%;
+    height: 30%;
+}
+.crad-title{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.price{
+    display: flex;
+    justify-content: space-between;
+}
+.card-price{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.smile{
+    display: flex;
+   
+}
+.descrip{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

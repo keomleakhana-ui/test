@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #test{
+        width: 300px;
+        height: 300px;
+        background-color: blue;
+    }
+    #child{
+        width: 100%;
+        height: 50%;
+        background-color: red;
+    }
+    .child1{
+        width: 64px;
+        height: 64px;
+        background-color: red;
+    }
+    .div2{
+        width: 4rem;
+        height: 64px;
+        background-color: blue;
+    }
+     .parents{
+        width: 64px;
+        height: 64px;
+        background-color: blue;
+    }
+    .child{
+        width: 4em;
+        height: 4rem;
+        background-color: red;
+    }
+    p{
+        color: white;
+    }
+    h1{
+        color: white;
+        font-size: 10px;
+        text-align: center;
+    }
+</style>
+<body>
+    <div id="test">
+        <h1>use px</h1>
+        <div id="child">
+            <h1>use %</h1>
+        </div>
+    </div> 
+    <div class="child1">
+        <h1>use px</h1>
+        <div class="div2">
+            <h1>use rem</h1>
+        </div>
+    </div><br>
+    <div class="parents">
+        <p style="font-size: 10px;">1em=16px</p>
+        <div class="child">
+            <p style="font-size: 10px;">4em=64px</p>
+        </div>
+    </div>
+</body>
+</html>

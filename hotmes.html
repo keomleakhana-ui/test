@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .parent{
+        width: 1000px;
+        height: 508px;
+        margin-left: 20px;
+        margin-top: 30px;
+        border: 2px solid ;
+    }
+    .child1{
+        width: 100%;
+        height: 98px;
+        background-color: purple;
+        display: flex;
+        margin: 2px;
+        justify-content: center;
+        align-items: center;
+    }
+    .child2{
+        width: 100%;
+        height: 98px;
+        background-color: yellow;
+        display: flex;
+        margin: 2px;
+        justify-content: center;
+        align-items: center;
+    }
+    .child3{
+        width: 100%;
+        height: 198px;
+        display: flex;
+    }
+   .child3 .sun1{
+        width: 30%;
+        height: 198px;
+        background-color: green;
+        margin: 2px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .control{
+        width:70% ;
+        height: 398;
+    }
+    .sun2{
+        width: 100%;
+        height: 98px;
+        background-color: aqua;
+        display: flex;
+        margin: 2px;
+        justify-content: center;
+        align-items: center;
+    }
+    .sun3{
+        width: 100%;
+        height: 98px;
+        background-color: blue;
+        display: flex;
+        margin: 2px;
+        justify-content: center;
+        align-items: center;
+    }
+    .child4{
+        width: 100%;
+        height: 98px;
+        background-color: orange;
+        display: flex;
+        margin: 2px;
+        margin-top: 4px;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+<body>
+    <div class="parent">
+        <div class="child1">
+            <h1>Header</h1>
+        </div>
+        <div class="child2">
+            <h1>Navigate</h1>
+        </div>
+        <div class="child3">
+            <div class="sun1">
+                <h1>Aside</h1>
+            </div>
+           <div class="control">
+             <div class="sun2">
+                <h1>Content</h1>
+            </div>
+             <div class="sun3">
+                <h1>Section</h1>
+            </div>
+           </div>
+        </div>
+        <div class="child4">
+            <h1>Footer</h1>
+        </div>
+    </div>
+</body>
+</html>
